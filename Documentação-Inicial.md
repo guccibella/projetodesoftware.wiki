@@ -5,5 +5,10 @@
    3. Problema de verificação de prioridade de pedidos ou chegada
    4. Problema de gerenciamento de filiais
    5. Clientes gostariam de saber mais informações do pedido
-   6. 
+ 
+## Metas:
+   1. Saber informações relevantes ao financeiro (preço dos itens e taxas)
+   2. Saber informações sobre atendentes, franquias e clientes
+   3. Decidir a ordem de pedidos atendidos baseados na prioridade do cliente
+   4. Entregar os pedidos mais rápido e melhorar o controle dos pagamentos
 
