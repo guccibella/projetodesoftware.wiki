@@ -12,3 +12,5 @@
    3. Decidir a ordem de pedidos atendidos baseados na prioridade do cliente
    4. Entregar os pedidos mais rápido e melhorar o controle dos pagamentos
 
+* Spreadsheet com os requisitos funcionais e regras administrativas: [Spreadsheet](https://docs.google.com/spreadsheets/d/1Sdc4SBLOHW2okaqY5yEcQUFaOHSBjQ5zbaKdDS10dH0/edit?usp=sharing)
+
