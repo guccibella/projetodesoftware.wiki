@@ -14,7 +14,8 @@
 
 * Spreadsheet com os requisitos funcionais e regras administrativas: [Spreadsheet](https://docs.google.com/spreadsheets/d/1Sdc4SBLOHW2okaqY5yEcQUFaOHSBjQ5zbaKdDS10dH0/edit?usp=sharing)
 
-![a6f2ae24-7147-4ef0-96f0-c3154e325aee](https://user-images.githubusercontent.com/43314391/78318494-3ae7a000-753b-11ea-91ee-4ebf054e1b0e.jpg)
+![1bf4ba24-049d-4535-8bbc-4c3bd63e3f24](https://user-images.githubusercontent.com/43314391/80265824-3f513580-866f-11ea-891e-ffdbfe7cdc37.jpg)
+
 
 
 
