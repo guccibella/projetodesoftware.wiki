@@ -14,7 +14,7 @@
 
 * Spreadsheet com os requisitos funcionais e regras administrativas: [Spreadsheet](https://docs.google.com/spreadsheets/d/1Sdc4SBLOHW2okaqY5yEcQUFaOHSBjQ5zbaKdDS10dH0/edit?usp=sharing)
 
-![1bf4ba24-049d-4535-8bbc-4c3bd63e3f24](https://user-images.githubusercontent.com/43314391/80265824-3f513580-866f-11ea-891e-ffdbfe7cdc37.jpg)
+<img width="865" alt="Captura de Tela 2020-06-06 às 20 27 26" src="https://user-images.githubusercontent.com/43314391/83956413-2e7e0d00-a834-11ea-8353-a710dfdfa8c0.png">
 
 
 
