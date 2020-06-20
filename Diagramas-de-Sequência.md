@@ -13,11 +13,7 @@
 
 * Autor: Isabella Scalon
 ***
-### Modificando Ofertas
-<img width="562" alt="sequencia4-gerente" src="https://user-images.githubusercontent.com/43314391/83954391-2d8eb080-a81f-11ea-8cb2-2672f56b527c.png">
+### Acompanha Pedido
+<img width="463" alt="Captura de Tela 2020-06-20 às 15 06 44" src="https://user-images.githubusercontent.com/43314391/85208540-c3d6d200-b307-11ea-8bc2-a53c00d93618.png">
 
 * Autor: Isabella Scalon
-***
-![Diagrama de Sequencia](https://user-images.githubusercontent.com/43314391/83955627-1b1a7400-a82b-11ea-847e-b5e7aafd1d7e.png)
-
-* Autor: Felipe Ragazzi, Henrique Pavani, Flavio Navikas
