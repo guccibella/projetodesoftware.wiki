@@ -11,7 +11,8 @@
 - Bebida: produto disponível no restaurante; tem tipo de bebida, preços e código
 
 
-![IMG_3998](https://user-images.githubusercontent.com/43314391/80269296-d4aaf480-8684-11ea-80c5-497861d93df5.jpg)
+<img width="653" alt="Captura de Tela 2020-06-20 às 16 45 58" src="https://user-images.githubusercontent.com/43314391/85210359-942ec680-b315-11ea-9ec9-ae1f9e895a41.png">
+
 
 - Autor/Revisão: Isabella Scalon, Felipe Ragazzi, Henrique Pavani, Flavio Navikas 
 
