@@ -6,6 +6,6 @@
 ***
 
 ### Diagrama Final
-
+Para visitar o Diagrama de Sequencia: Entrega Pedido (final) clique [aqui](https://drive.google.com/file/d/1cJW-siKGM_iK1n_t68hWAGQA2rDqGMvK/view?usp=sharing)
 
 * Autor: Flavio Navikas 
