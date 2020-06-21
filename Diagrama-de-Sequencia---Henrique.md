@@ -1,0 +1,1 @@
+# Para vizualizar o Diagrama de sequencia do Henrique Pavani Rodrigues, TIA: 41807960, clique aqui https://docs.google.com/document/d/1YEAdXWPiuMXdMMfiEx-u6AuP2I9Ule6Xf6h5OvTTbr8/edit?usp=sharing
