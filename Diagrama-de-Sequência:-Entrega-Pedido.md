@@ -6,6 +6,7 @@
 ***
 
 ### Diagrama Final
+<img width="478" alt="Captura de Tela 2020-06-20 às 22 21 45" src="https://user-images.githubusercontent.com/43314391/85214664-7167d680-b344-11ea-95a6-42ae8499d732.png">
 
 Para o diagrama final foram estudados os conteúdos dos seguintes sites:
 * [UML.org](https://www.uml-diagrams.org/sequence-diagrams.html)
