@@ -6,6 +6,12 @@
 ***
 
 ### Diagrama Final
-Para visitar o Diagrama de Sequencia: Entrega Pedido (final) clique [aqui](https://drive.google.com/file/d/1cJW-siKGM_iK1n_t68hWAGQA2rDqGMvK/view?usp=sharing)
+
+Para o diagrama final foram estudados os conteúdos dos seguintes sites:
+[UML.org](https://www.uml-diagrams.org/sequence-diagrams.html)
+[IBM Developer - Sequence Diagram](https://developer.ibm.com/articles/the-sequence-diagram/)
+Conteúdos da aula
+
+**Para visitar o Diagrama de Sequencia: Entrega Pedido (final) clique** [aqui](https://drive.google.com/file/d/1cJW-siKGM_iK1n_t68hWAGQA2rDqGMvK/view?usp=sharing)
 
 * Autor: Flavio Navikas 
